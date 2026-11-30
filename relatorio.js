@@ -124,7 +124,7 @@ function pagina({ titulo, subtitulo, r, mensal }) {
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Raleway,sans-serif;color:#03172c;font-feature-settings:'lnum','tnum';width:210mm;padding:16mm 16mm 14mm}
 header{display:flex;justify-content:space-between;align-items:center}
-header .mcr{height:12mm} header .eqi{height:10mm}
+header .mcr{height:12mm} header .eqi{height:14.6mm}
 h1{margin-top:12mm;font-size:30pt;font-weight:800;line-height:1;letter-spacing:-.02em}
 h1 span{display:block;color:#f46a25}
 .sub{margin-top:4mm;font-size:11pt;color:#4b6178}
