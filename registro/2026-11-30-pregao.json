@@ -1,0 +1,83 @@
+{
+ "data": "2026-11-30",
+ "geradoEm": 1796074151680,
+ "altas": [
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 12.16,
+   "var": 14.83
+  },
+  {
+   "cod": "USIM5",
+   "nome": "Usiminas",
+   "preco": 5.21,
+   "var": 5.04
+  },
+  {
+   "cod": "EMBJ3",
+   "nome": "Embraer",
+   "preco": 107.02,
+   "var": 4.99
+  },
+  {
+   "cod": "PSSA3",
+   "nome": "Porto Seguro",
+   "preco": 45.5,
+   "var": 4.24
+  },
+  {
+   "cod": "MBRF3",
+   "nome": "MBRF",
+   "preco": 19.05,
+   "var": 3.98
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "YDUQ3",
+   "nome": "Yduqs",
+   "preco": 11.41,
+   "var": -3.55
+  },
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 4.72,
+   "var": -2.88
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 13.1,
+   "var": -2.67
+  },
+  {
+   "cod": "TEND3",
+   "nome": "Tenda",
+   "preco": 18.21,
+   "var": -2.41
+  },
+  {
+   "cod": "CURY3",
+   "nome": "Cury",
+   "preco": 28.86,
+   "var": -2.3
+  }
+ ],
+ "ibov": {
+  "pontos": 178348.23,
+  "var": 1.01
+ },
+ "dolar": {
+  "preco": 5.5728,
+  "var": 0.26
+ },
+ "conf": {
+  "fimPregao": 1796068800000,
+  "ibovHorario": 1796073241000,
+  "ibovData": "2026-11-30",
+  "acoes": 75,
+  "carteira": 76
+ }
+}
