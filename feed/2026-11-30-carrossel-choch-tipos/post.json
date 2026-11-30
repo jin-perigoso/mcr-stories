@@ -1,0 +1,10 @@
+{
+  "quando": "2026-11-30T19:57:44-03:00",
+  "imagens": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg"
+  ],
+  "legenda": "legenda.txt"
+}
