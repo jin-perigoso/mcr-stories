@@ -1,0 +1,12 @@
+Dá pra operar o Ibovespa com menos de R$ 200? 👀
+
+O mini índice é um contrato da B3 que acompanha o Ibovespa. Cada ponto vale R$ 0,20, então um contrato hoje equivale a cerca de R$ 35 mil. Para operar no mesmo dia (day trade), a corretora pede só uma margem de garantia, perto de R$ 155 por contrato.
+
+A margem pequena abre a possibilidade de ganho, e também de perda rápida: em 5 minutos o índice pode andar centenas de pontos. Se a perda consumir a margem, a corretora encerra a operação.
+
+Entenda a dinâmica antes de começar. A mesa de renda variável da MCR acompanha o mercado desde as 7h50.
+💬 Quer saber se faz sentido para você? Chama no direct e fale com um assessor.
+
+Conteúdo educativo, não é recomendação de investimento. Operações com mini contratos envolvem alto risco e podem gerar perda do valor depositado. Valores ilustrativos: margens mudam diariamente. MCR Up Invest, AI contratado da EQI Investimentos.
+
+#miniindice #ibovespa #daytrade #b3 #mercadofinanceiro
