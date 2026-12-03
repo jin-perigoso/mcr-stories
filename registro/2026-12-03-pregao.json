@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-03",
+ "geradoEm": 1796333378114,
+ "altas": [
+  {
+   "cod": "SUZB3",
+   "nome": "Suzano",
+   "preco": 52.07,
+   "var": 1.8
+  },
+  {
+   "cod": "VAMO3",
+   "nome": "Vamos",
+   "preco": 3.07,
+   "var": 1.32
+  },
+  {
+   "cod": "EMBJ3",
+   "nome": "Embraer",
+   "preco": 111.57,
+   "var": 1.07
+  },
+  {
+   "cod": "VALE3",
+   "nome": "Vale",
+   "preco": 57.75,
+   "var": 0.87
+  },
+  {
+   "cod": "WEGE3",
+   "nome": "WEG",
+   "preco": 48.95,
+   "var": 0.66
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "AZZA3",
+   "nome": "Azzas 2154",
+   "preco": 13.87,
+   "var": -7.53
+  },
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 9.92,
+   "var": -7.29
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 12.27,
+   "var": -6.05
+  },
+  {
+   "cod": "DIRR3",
+   "nome": "Direcional",
+   "preco": 9.06,
+   "var": -5.62
+  },
+  {
+   "cod": "VIVA3",
+   "nome": "Vivara",
+   "preco": 15.44,
+   "var": -4.57
+  }
+ ],
+ "ibov": {
+  "pontos": 170703.08,
+  "var": -1.11
+ },
+ "dolar": {
+  "preco": 5.6608,
+  "var": 1.28
+ },
+ "conf": {
+  "fimPregao": 1796328000000,
+  "ibovHorario": 1796332309000,
+  "ibovData": "2026-12-03",
+  "acoes": 75,
+  "carteira": 76
+ }
+}
