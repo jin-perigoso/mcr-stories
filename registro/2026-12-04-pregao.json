@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-04",
+ "geradoEm": 1796419770910,
+ "altas": [
+  {
+   "cod": "AZZA3",
+   "nome": "Azzas 2154",
+   "preco": 14.45,
+   "var": 4.18
+  },
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 7.36,
+   "var": 2.94
+  },
+  {
+   "cod": "CSAN3",
+   "nome": "Cosan",
+   "preco": 3.72,
+   "var": 2.76
+  },
+  {
+   "cod": "GGBR4",
+   "nome": "Gerdau",
+   "preco": 25.68,
+   "var": 2.11
+  },
+  {
+   "cod": "ABEV3",
+   "nome": "Ambev",
+   "preco": 16.24,
+   "var": 1.69
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "POMO4",
+   "nome": "Marcopolo",
+   "preco": 3.16,
+   "var": -7.33
+  },
+  {
+   "cod": "VAMO3",
+   "nome": "Vamos",
+   "preco": 2.94,
+   "var": -4.23
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 11.76,
+   "var": -4.16
+  },
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 4.01,
+   "var": -4.07
+  },
+  {
+   "cod": "AURE3",
+   "nome": "Auren",
+   "preco": 11.88,
+   "var": -3.41
+  }
+ ],
+ "ibov": {
+  "pontos": 170284.48,
+  "var": -0.25
+ },
+ "dolar": {
+  "preco": 5.7035,
+  "var": 1
+ },
+ "conf": {
+  "fimPregao": 1796414400000,
+  "ibovHorario": 1796418727000,
+  "ibovData": "2026-12-04",
+  "acoes": 75,
+  "carteira": 76
+ }
+}
