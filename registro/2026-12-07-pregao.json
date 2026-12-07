@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-07",
+ "geradoEm": 1796678960414,
+ "altas": [
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 4.27,
+   "var": 6.48
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 12.01,
+   "var": 2.13
+  },
+  {
+   "cod": "TIMS3",
+   "nome": "TIM",
+   "preco": 21.81,
+   "var": 1.68
+  },
+  {
+   "cod": "RADL3",
+   "nome": "Raia Drogasil",
+   "preco": 16.77,
+   "var": 1.45
+  },
+  {
+   "cod": "BEEF3",
+   "nome": "Minerva",
+   "preco": 3.82,
+   "var": 1.33
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 8.67,
+   "var": -12.6
+  },
+  {
+   "cod": "CSMG3",
+   "nome": "Copasa",
+   "preco": 61.85,
+   "var": -4.09
+  },
+  {
+   "cod": "RAIL3",
+   "nome": "Rumo",
+   "preco": 16,
+   "var": -4.02
+  },
+  {
+   "cod": "PRIO3",
+   "nome": "PRIO",
+   "preco": 57.72,
+   "var": -3.8
+  },
+  {
+   "cod": "TEND3",
+   "nome": "Tenda",
+   "preco": 15.19,
+   "var": -3.49
+  }
+ ],
+ "ibov": {
+  "pontos": 168866.78,
+  "var": -0.83
+ },
+ "dolar": {
+  "preco": 5.6862,
+  "var": -0.3
+ },
+ "conf": {
+  "fimPregao": 1796673600000,
+  "ibovHorario": 1796677936000,
+  "ibovData": "2026-12-07",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
