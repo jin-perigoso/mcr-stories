@@ -37,7 +37,7 @@
    "conf": {
     "sym": "^IXIC",
     "negociadoEm": "2026-12-08",
-    "horario": 1796767191000,
+    "horario": 1796767264000,
     "intradiario": 24026.105
    }
   },
@@ -45,14 +45,14 @@
    "nome": "Bitcoin",
    "cod": "BTC",
    "chave": "BTC",
-   "preco": 47417.13,
-   "var": 0.03,
+   "preco": 47292.16,
+   "var": -0.23,
    "pre": "US$ ",
    "conf": {
     "sym": "BTC-USD",
     "negociadoEm": "2026-12-08",
-    "horario": 1796767186000,
-    "intradiario": 47417.13
+    "horario": 1796767266000,
+    "intradiario": 47292.16
    }
   },
   {
@@ -72,14 +72,14 @@
    "nome": "Ouro",
    "cod": "GOLD",
    "chave": "GOLD",
-   "preco": 3780.699951171875,
-   "var": -0.11,
+   "preco": 3781.699951171875,
+   "var": -0.08,
    "pre": "US$ ",
    "conf": {
     "sym": "GC=F",
     "negociadoEm": "2026-12-08",
-    "horario": 1796766585000,
-    "intradiario": 3780.7
+    "horario": 1796766661000,
+    "intradiario": 3781.7
    }
   }
  ]
