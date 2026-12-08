@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-08",
+ "geradoEm": 1796765373167,
+ "altas": [
+  {
+   "cod": "BBAS3",
+   "nome": "Banco do Brasil",
+   "preco": 16.16,
+   "var": 7.45
+  },
+  {
+   "cod": "AZZA3",
+   "nome": "Azzas 2154",
+   "preco": 14.7,
+   "var": 3.16
+  },
+  {
+   "cod": "PRIO3",
+   "nome": "PRIO",
+   "preco": 59.21,
+   "var": 2.58
+  },
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 4.36,
+   "var": 2.11
+  },
+  {
+   "cod": "EMBJ3",
+   "nome": "Embraer",
+   "preco": 112.12,
+   "var": 1.79
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "TEND3",
+   "nome": "Tenda",
+   "preco": 14.26,
+   "var": -6.12
+  },
+  {
+   "cod": "MRVE3",
+   "nome": "MRV",
+   "preco": 5.1,
+   "var": -5.38
+  },
+  {
+   "cod": "CURY3",
+   "nome": "Cury",
+   "preco": 24.24,
+   "var": -4.94
+  },
+  {
+   "cod": "CYRE3",
+   "nome": "Cyrela",
+   "preco": 19.32,
+   "var": -4.92
+  },
+  {
+   "cod": "ASAI3",
+   "nome": "Assaí",
+   "preco": 10,
+   "var": -4.85
+  }
+ ],
+ "ibov": {
+  "pontos": 167726.17,
+  "var": -0.68
+ },
+ "dolar": {
+  "preco": 5.7081,
+  "var": 0.37
+ },
+ "conf": {
+  "fimPregao": 1796760000000,
+  "ibovHorario": 1796764339000,
+  "ibovData": "2026-12-08",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
