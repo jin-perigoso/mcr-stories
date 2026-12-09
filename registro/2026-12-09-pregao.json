@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-09",
+ "geradoEm": 1796851771390,
+ "altas": [
+  {
+   "cod": "VBBR3",
+   "nome": "Vibra",
+   "preco": 33.63,
+   "var": 6.19
+  },
+  {
+   "cod": "MRVE3",
+   "nome": "MRV",
+   "preco": 5.34,
+   "var": 4.71
+  },
+  {
+   "cod": "CYRE3",
+   "nome": "Cyrela",
+   "preco": 20,
+   "var": 3.52
+  },
+  {
+   "cod": "UGPA3",
+   "nome": "Ultrapar",
+   "preco": 31.77,
+   "var": 3.22
+  },
+  {
+   "cod": "BPAC11",
+   "nome": "BTG Pactual",
+   "preco": 55.78,
+   "var": 2.63
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "CSAN3",
+   "nome": "Cosan",
+   "preco": 3.43,
+   "var": -6.03
+  },
+  {
+   "cod": "POMO4",
+   "nome": "Marcopolo",
+   "preco": 3.05,
+   "var": -4.98
+  },
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 3.16,
+   "var": -4.24
+  },
+  {
+   "cod": "KLBN11",
+   "nome": "Klabin",
+   "preco": 14.88,
+   "var": -3.12
+  },
+  {
+   "cod": "SUZB3",
+   "nome": "Suzano",
+   "preco": 50.57,
+   "var": -2.66
+  }
+ ],
+ "ibov": {
+  "pontos": 168112.33,
+  "var": 0.23
+ },
+ "dolar": {
+  "preco": 5.6769,
+  "var": -0.59
+ },
+ "conf": {
+  "fimPregao": 1796846400000,
+  "ibovHorario": 1796850738000,
+  "ibovData": "2026-12-09",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
