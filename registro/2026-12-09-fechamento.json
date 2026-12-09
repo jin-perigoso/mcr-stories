@@ -1,0 +1,86 @@
+{
+ "data": "2026-12-09",
+ "ativos": [
+  {
+   "nome": "Petróleo Brent",
+   "cod": "BRENT",
+   "chave": "OIL",
+   "preco": 88.19999694824219,
+   "var": -2.81,
+   "pre": "US$ ",
+   "conf": {
+    "sym": "BZ=F",
+    "negociadoEm": "2026-12-09",
+    "horario": 1796852916000,
+    "intradiario": 88.2
+   }
+  },
+  {
+   "nome": "S&P 500",
+   "cod": "SP500",
+   "chave": "SP500",
+   "preco": 7258.07,
+   "var": 0.01,
+   "conf": {
+    "sym": "^GSPC",
+    "negociadoEm": "2026-12-09",
+    "horario": 1796853162000,
+    "intradiario": 7258.07
+   }
+  },
+  {
+   "nome": "Nasdaq",
+   "cod": "NASDAQ",
+   "chave": "NASDAQ",
+   "preco": 24063.383,
+   "var": 0.16,
+   "conf": {
+    "sym": "^IXIC",
+    "negociadoEm": "2026-12-09",
+    "horario": 1796853539000,
+    "intradiario": 24063.383
+   }
+  },
+  {
+   "nome": "Bitcoin",
+   "cod": "BTC",
+   "chave": "BTC",
+   "preco": 49992.43,
+   "var": 5.7,
+   "pre": "US$ ",
+   "conf": {
+    "sym": "BTC-USD",
+    "negociadoEm": "2026-12-09",
+    "horario": 1796853536000,
+    "intradiario": 49992.43
+   }
+  },
+  {
+   "nome": "VIX",
+   "cod": "Volatilidade do S&P 500",
+   "chave": "VIX",
+   "preco": 20.73,
+   "var": -5.04,
+   "conf": {
+    "sym": "^VIX",
+    "negociadoEm": "2026-12-09",
+    "horario": 1796850901000,
+    "intradiario": 20.73
+   }
+  },
+  {
+   "nome": "Ouro",
+   "cod": "GOLD",
+   "chave": "GOLD",
+   "preco": 3864.39990234375,
+   "var": 1.77,
+   "pre": "US$ ",
+   "conf": {
+    "sym": "GC=F",
+    "negociadoEm": "2026-12-09",
+    "horario": 1796852939000,
+    "intradiario": 3864.4
+   }
+  }
+ ]
+}
