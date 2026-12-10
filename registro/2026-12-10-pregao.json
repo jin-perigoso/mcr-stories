@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-10",
+ "geradoEm": 1796938199179,
+ "altas": [
+  {
+   "cod": "MBRF3",
+   "nome": "MBRF",
+   "preco": 17.89,
+   "var": 4.99
+  },
+  {
+   "cod": "TEND3",
+   "nome": "Tenda",
+   "preco": 14.55,
+   "var": 1.11
+  },
+  {
+   "cod": "PETR3",
+   "nome": "Petrobras",
+   "preco": 46.92,
+   "var": 0.77
+  },
+  {
+   "cod": "POMO4",
+   "nome": "Marcopolo",
+   "preco": 3.07,
+   "var": 0.66
+  },
+  {
+   "cod": "BEEF3",
+   "nome": "Minerva",
+   "preco": 3.73,
+   "var": 0.54
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 2.89,
+   "var": -8.54
+  },
+  {
+   "cod": "CSAN3",
+   "nome": "Cosan",
+   "preco": 3.15,
+   "var": -8.16
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 11.18,
+   "var": -7.37
+  },
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 6.64,
+   "var": -7.26
+  },
+  {
+   "cod": "CEAB3",
+   "nome": "C&A",
+   "preco": 7.3,
+   "var": -6.77
+  }
+ ],
+ "ibov": {
+  "pontos": 165566.44,
+  "var": -1.51
+ },
+ "dolar": {
+  "preco": 5.7791,
+  "var": 1.79
+ },
+ "conf": {
+  "fimPregao": 1796932800000,
+  "ibovHorario": 1796937271000,
+  "ibovData": "2026-12-10",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
