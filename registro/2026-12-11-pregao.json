@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-11",
+ "geradoEm": 1797024560022,
+ "altas": [
+  {
+   "cod": "YDUQ3",
+   "nome": "Yduqs",
+   "preco": 10.45,
+   "var": 5.56
+  },
+  {
+   "cod": "CURY3",
+   "nome": "Cury",
+   "preco": 25.16,
+   "var": 3.62
+  },
+  {
+   "cod": "AXIA3",
+   "nome": "Axia Energia",
+   "preco": 47.65,
+   "var": 2.54
+  },
+  {
+   "cod": "AZZA3",
+   "nome": "Azzas 2154",
+   "preco": 13.92,
+   "var": 2.13
+  },
+  {
+   "cod": "TEND3",
+   "nome": "Tenda",
+   "preco": 14.86,
+   "var": 2.13
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.95,
+   "var": -10.39
+  },
+  {
+   "cod": "PRIO3",
+   "nome": "PRIO",
+   "preco": 55.07,
+   "var": -6.5
+  },
+  {
+   "cod": "PETR3",
+   "nome": "Petrobras",
+   "preco": 45,
+   "var": -4.09
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 10.83,
+   "var": -3.13
+  },
+  {
+   "cod": "GOAU4",
+   "nome": "Metalúrgica Gerdau",
+   "preco": 10.89,
+   "var": -2.51
+  }
+ ],
+ "ibov": {
+  "pontos": 165174.38,
+  "var": -0.24
+ },
+ "dolar": {
+  "preco": 5.7439,
+  "var": -0.59
+ },
+ "conf": {
+  "fimPregao": 1797019200000,
+  "ibovHorario": 1797023641000,
+  "ibovData": "2026-12-11",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
