@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-14",
+ "geradoEm": 1797283770407,
+ "altas": [
+  {
+   "cod": "COGN3",
+   "nome": "Cogna",
+   "preco": 1.78,
+   "var": 4.71
+  },
+  {
+   "cod": "MBRF3",
+   "nome": "MBRF",
+   "preco": 18.53,
+   "var": 3.64
+  },
+  {
+   "cod": "BEEF3",
+   "nome": "Minerva",
+   "preco": 3.88,
+   "var": 3.19
+  },
+  {
+   "cod": "CSMG3",
+   "nome": "Copasa",
+   "preco": 63.5,
+   "var": 3.17
+  },
+  {
+   "cod": "AURE3",
+   "nome": "Auren",
+   "preco": 11.88,
+   "var": 2.33
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.42,
+   "var": -8.91
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 10.28,
+   "var": -5.08
+  },
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 2.7,
+   "var": -4.59
+  },
+  {
+   "cod": "BRAP4",
+   "nome": "Bradespar",
+   "preco": 15.04,
+   "var": -4.51
+  },
+  {
+   "cod": "VALE3",
+   "nome": "Vale",
+   "preco": 55.48,
+   "var": -4.33
+  }
+ ],
+ "ibov": {
+  "pontos": 163550.44,
+  "var": -0.98
+ },
+ "dolar": {
+  "preco": 5.771,
+  "var": 0.46
+ },
+ "conf": {
+  "fimPregao": 1797278400000,
+  "ibovHorario": 1797282761000,
+  "ibovData": "2026-12-14",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
