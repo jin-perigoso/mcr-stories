@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-15",
+ "geradoEm": 1797370170817,
+ "altas": [
+  {
+   "cod": "YDUQ3",
+   "nome": "Yduqs",
+   "preco": 10.9,
+   "var": 5.83
+  },
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 8.81,
+   "var": 3.89
+  },
+  {
+   "cod": "ASAI3",
+   "nome": "Assaí",
+   "preco": 10.28,
+   "var": 3.63
+  },
+  {
+   "cod": "CEAB3",
+   "nome": "C&A",
+   "preco": 7.71,
+   "var": 3.07
+  },
+  {
+   "cod": "AZZA3",
+   "nome": "Azzas 2154",
+   "preco": 14.27,
+   "var": 2.44
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 2.54,
+   "var": -5.93
+  },
+  {
+   "cod": "FLRY3",
+   "nome": "Fleury",
+   "preco": 21.03,
+   "var": -2.77
+  },
+  {
+   "cod": "SUZB3",
+   "nome": "Suzano",
+   "preco": 48.47,
+   "var": -2.57
+  },
+  {
+   "cod": "PRIO3",
+   "nome": "PRIO",
+   "preco": 54.33,
+   "var": -2.46
+  },
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 3.98,
+   "var": -2.21
+  }
+ ],
+ "ibov": {
+  "pontos": 162465.66,
+  "var": -0.66
+ },
+ "dolar": {
+  "preco": 5.7824,
+  "var": 0.21
+ },
+ "conf": {
+  "fimPregao": 1797364800000,
+  "ibovHorario": 1797369085000,
+  "ibovData": "2026-12-15",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
