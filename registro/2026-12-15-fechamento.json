@@ -5,14 +5,14 @@
    "nome": "Petróleo Brent",
    "cod": "BRENT",
    "chave": "OIL",
-   "preco": 81.83000183105469,
-   "var": -3.48,
+   "preco": 83.9800033569336,
+   "var": null,
    "pre": "US$ ",
    "conf": {
     "sym": "BZ=F",
-    "negociadoEm": "2026-12-15",
-    "horario": 1797371320000,
-    "intradiario": 81.83
+    "negociadoEm": "2026-12-16",
+    "horario": 1797427714000,
+    "intradiario": 83.98
    }
   },
   {
@@ -37,7 +37,7 @@
    "conf": {
     "sym": "^IXIC",
     "negociadoEm": "2026-12-15",
-    "horario": 1797371983000,
+    "horario": 1797372959000,
     "intradiario": 23106.428
    }
   },
@@ -45,41 +45,41 @@
    "nome": "Bitcoin",
    "cod": "BTC",
    "chave": "BTC",
-   "preco": 45186.07,
-   "var": -1.12,
+   "preco": 43800,
+   "var": -0.99,
    "pre": "US$ ",
    "conf": {
     "sym": "BTC-USD",
-    "negociadoEm": "2026-12-15",
-    "horario": 1797371980000,
-    "intradiario": 45186.07
+    "negociadoEm": "2026-12-16",
+    "horario": 1797428342000,
+    "intradiario": 43800
    }
   },
   {
    "nome": "VIX",
    "cod": "Volatilidade do S&P 500",
    "chave": "VIX",
-   "preco": 25.4,
-   "var": 3.21,
+   "preco": 24.37,
+   "var": null,
    "conf": {
     "sym": "^VIX",
-    "negociadoEm": "2026-12-15",
-    "horario": 1797369301000,
-    "intradiario": 25.4
+    "negociadoEm": "2026-12-16",
+    "horario": 1797427441000,
+    "intradiario": 24.37
    }
   },
   {
    "nome": "Ouro",
    "cod": "GOLD",
    "chave": "GOLD",
-   "preco": 3726.89990234375,
-   "var": 1.01,
+   "preco": 3661.800048828125,
+   "var": null,
    "pre": "US$ ",
    "conf": {
     "sym": "GC=F",
-    "negociadoEm": "2026-12-15",
-    "horario": 1797371379000,
-    "intradiario": 3726.9
+    "negociadoEm": "2026-12-16",
+    "horario": 1797427734000,
+    "intradiario": 3660.3
    }
   }
  ]
