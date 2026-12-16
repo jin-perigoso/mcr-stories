@@ -340,6 +340,8 @@ async function agora(simular) {
   let falhas = 0;
   for (let i = 0; i < horarios.length; i++) {
     const n = i + 1;
+    // reunião 16/12: só os Stories de config.storiesAtivos vão ao ar (menos Stories por dia = mais gente até o fim)
+    if (config.storiesAtivos && !config.storiesAtivos.includes(n) && !arquivoDoSlot(data, n)) continue;
     // começa 1 min antes: gerar, hospedar e o Instagram processar leva ~1 min, e o Story cai no horário
     const atraso = minutos - emMinutos(horarios[i]) + (config.antecipacaoMinutos ?? 0);
     if (atraso < 0 || reg[n]) continue;
@@ -421,6 +423,7 @@ function verificar(data) {
   horarios.forEach((h, i) => {
     const n = i + 1;
     const arquivo = arquivoDoSlot(data, n);
+    if (config.storiesAtivos && !config.storiesAtivos.includes(n) && !arquivo) { console.log(`  ${n}  ${h}  ${(config.pautas[i] || '').padEnd(50)} ${'desligado'.padStart(10)}`); return; }
     const pauta = (config.pautas[i] || '').padEnd(50);
     if (!arquivo) { console.log(`  ${n}  ${h}  ${pauta} ${(reg[n] ? 'publicado' : 'automático').padStart(10)}`); return; }
     const { problemas, avisos } = validar(arquivo);

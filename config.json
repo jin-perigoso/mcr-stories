@@ -16,6 +16,8 @@
     "Maiores baixas (pós-pregão)",
     "Fechamento: Brent, S&P 500, NASDAQ, BTC, VIX, GOLD"
   ],
+  "_storiesAtivos": "Reunião 16/12 (Alexandre): 3 Stories por dia em vez de 6. Os outros horários continuam valendo para Telegram e X e para arquivo manual em fila/.",
+  "storiesAtivos": [2, 3, 6],
   "diasUteis": true,
   "feriados": [],
   "toleranciaMinutos": 90,
