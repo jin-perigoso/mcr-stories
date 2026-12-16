@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-16",
+ "geradoEm": 1797458423270,
+ "altas": [
+  {
+   "cod": "TEND3",
+   "nome": "Tenda",
+   "preco": 16.42,
+   "var": 11.93
+  },
+  {
+   "cod": "USIM5",
+   "nome": "Usiminas",
+   "preco": 4.69,
+   "var": 6.59
+  },
+  {
+   "cod": "CURY3",
+   "nome": "Cury",
+   "preco": 26.4,
+   "var": 5.6
+  },
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 2.67,
+   "var": 5.12
+  },
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.58,
+   "var": 4.69
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 8.55,
+   "var": -2.95
+  },
+  {
+   "cod": "MOTV3",
+   "nome": "Motiva",
+   "preco": 15.3,
+   "var": -1.67
+  },
+  {
+   "cod": "VAMO3",
+   "nome": "Vamos",
+   "preco": 2.62,
+   "var": -1.5
+  },
+  {
+   "cod": "SANB11",
+   "nome": "Santander Brasil",
+   "preco": 25.85,
+   "var": -1.34
+  },
+  {
+   "cod": "SUZB3",
+   "nome": "Suzano",
+   "preco": 47.92,
+   "var": -1.13
+  }
+ ],
+ "ibov": {
+  "pontos": 163610,
+  "var": 0.7
+ },
+ "dolar": {
+  "preco": 5.7622,
+  "var": -0.31
+ },
+ "conf": {
+  "fimPregao": 1797451200000,
+  "ibovHorario": 1797455880000,
+  "ibovData": "2026-12-16",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
