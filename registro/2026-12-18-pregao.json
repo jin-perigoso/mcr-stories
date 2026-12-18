@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-18",
+ "geradoEm": 1797631228487,
+ "altas": [
+  {
+   "cod": "ASAI3",
+   "nome": "Assaí",
+   "preco": 10.99,
+   "var": 6.14
+  },
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 4.23,
+   "var": 4.19
+  },
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 2.77,
+   "var": 3.36
+  },
+  {
+   "cod": "LREN3",
+   "nome": "Lojas Renner",
+   "preco": 8.95,
+   "var": 2.29
+  },
+  {
+   "cod": "CSAN3",
+   "nome": "Cosan",
+   "preco": 3.21,
+   "var": 1.9
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "TEND3",
+   "nome": "Tenda",
+   "preco": 15.8,
+   "var": -7.39
+  },
+  {
+   "cod": "MRVE3",
+   "nome": "MRV",
+   "preco": 4.77,
+   "var": -6.84
+  },
+  {
+   "cod": "CSMG3",
+   "nome": "Copasa",
+   "preco": 59.05,
+   "var": -4.93
+  },
+  {
+   "cod": "RADL3",
+   "nome": "Raia Drogasil",
+   "preco": 15.98,
+   "var": -3.33
+  },
+  {
+   "cod": "VBBR3",
+   "nome": "Vibra",
+   "preco": 31.93,
+   "var": -3.24
+  }
+ ],
+ "ibov": {
+  "pontos": 165061.4,
+  "var": 0.02
+ },
+ "dolar": {
+  "preco": 5.6504,
+  "var": -0.28
+ },
+ "conf": {
+  "fimPregao": 1797624000000,
+  "ibovHorario": 1797628740000,
+  "ibovData": "2026-12-18",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
