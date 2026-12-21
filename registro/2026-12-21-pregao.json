@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-21",
+ "geradoEm": 1797890464409,
+ "altas": [
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 3.06,
+   "var": 10.47
+  },
+  {
+   "cod": "SMFT3",
+   "nome": "Smart Fit",
+   "preco": 20.05,
+   "var": 4.97
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 10.98,
+   "var": 4.57
+  },
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.88,
+   "var": 4.44
+  },
+  {
+   "cod": "CEAB3",
+   "nome": "C&A",
+   "preco": 8.1,
+   "var": 3.32
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "ASAI3",
+   "nome": "Assaí",
+   "preco": 10.36,
+   "var": -5.73
+  },
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 4.13,
+   "var": -2.36
+  },
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 8.83,
+   "var": -1.34
+  },
+  {
+   "cod": "BBAS3",
+   "nome": "Banco do Brasil",
+   "preco": 14.93,
+   "var": -1.32
+  },
+  {
+   "cod": "BEEF3",
+   "nome": "Minerva",
+   "preco": 3.86,
+   "var": -1.28
+  }
+ ],
+ "ibov": {
+  "pontos": 167388.4,
+  "var": 1.41
+ },
+ "dolar": {
+  "preco": 5.6416,
+  "var": -0.64
+ },
+ "conf": {
+  "fimPregao": 1797883200000,
+  "ibovHorario": 1797887820000,
+  "ibovData": "2026-12-21",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
