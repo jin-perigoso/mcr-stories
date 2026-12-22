@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-22",
+ "geradoEm": 1797976858139,
+ "altas": [
+  {
+   "cod": "VAMO3",
+   "nome": "Vamos",
+   "preco": 2.87,
+   "var": 4.74
+  },
+  {
+   "cod": "SANB11",
+   "nome": "Santander Brasil",
+   "preco": 26.98,
+   "var": 2.2
+  },
+  {
+   "cod": "PRIO3",
+   "nome": "PRIO",
+   "preco": 56.75,
+   "var": 1.61
+  },
+  {
+   "cod": "RADL3",
+   "nome": "Raia Drogasil",
+   "preco": 16.25,
+   "var": 1.12
+  },
+  {
+   "cod": "PETR3",
+   "nome": "Petrobras",
+   "preco": 46.25,
+   "var": 1.08
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.36,
+   "var": -8.84
+  },
+  {
+   "cod": "MRVE3",
+   "nome": "MRV",
+   "preco": 4.66,
+   "var": -5.09
+  },
+  {
+   "cod": "CSAN3",
+   "nome": "Cosan",
+   "preco": 3.14,
+   "var": -4.56
+  },
+  {
+   "cod": "MBRF3",
+   "nome": "MBRF",
+   "preco": 18.14,
+   "var": -4.07
+  },
+  {
+   "cod": "ASAI3",
+   "nome": "Assaí",
+   "preco": 9.97,
+   "var": -3.76
+  }
+ ],
+ "ibov": {
+  "pontos": 165944.88,
+  "var": -0.86
+ },
+ "dolar": {
+  "preco": 5.6438,
+  "var": 0.03
+ },
+ "conf": {
+  "fimPregao": 1797969600000,
+  "ibovHorario": 1797974280000,
+  "ibovData": "2026-12-22",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
