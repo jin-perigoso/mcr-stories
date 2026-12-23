@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-23",
+ "geradoEm": 1798063263132,
+ "altas": [
+  {
+   "cod": "KLBN11",
+   "nome": "Klabin",
+   "preco": 14.06,
+   "var": 3.84
+  },
+  {
+   "cod": "POMO4",
+   "nome": "Marcopolo",
+   "preco": 3.11,
+   "var": 3.67
+  },
+  {
+   "cod": "EMBJ3",
+   "nome": "Embraer",
+   "preco": 115.47,
+   "var": 3.42
+  },
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 8.96,
+   "var": 3.23
+  },
+  {
+   "cod": "VAMO3",
+   "nome": "Vamos",
+   "preco": 2.94,
+   "var": 2.44
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "CSMG3",
+   "nome": "Copasa",
+   "preco": 57.66,
+   "var": -4.39
+  },
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.16,
+   "var": -3.73
+  },
+  {
+   "cod": "CEAB3",
+   "nome": "C&A",
+   "preco": 7,
+   "var": -2.75
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 10.75,
+   "var": -1.74
+  },
+  {
+   "cod": "UGPA3",
+   "nome": "Ultrapar",
+   "preco": 31.72,
+   "var": -1.73
+  }
+ ],
+ "ibov": {
+  "pontos": 166987.44,
+  "var": 0.63
+ },
+ "dolar": {
+  "preco": 5.642,
+  "var": -0.01
+ },
+ "conf": {
+  "fimPregao": 1798056000000,
+  "ibovHorario": 1798060620000,
+  "ibovData": "2026-12-23",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
