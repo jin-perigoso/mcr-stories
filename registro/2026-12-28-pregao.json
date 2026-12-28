@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-28",
+ "geradoEm": 1798495224821,
+ "altas": [
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 10.07,
+   "var": 12.39
+  },
+  {
+   "cod": "CSNA3",
+   "nome": "CSN",
+   "preco": 3.14,
+   "var": 5.72
+  },
+  {
+   "cod": "PRIO3",
+   "nome": "PRIO",
+   "preco": 58.63,
+   "var": 3.71
+  },
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 10.93,
+   "var": 1.67
+  },
+  {
+   "cod": "BBSE3",
+   "nome": "BB Seguridade",
+   "preco": 36.85,
+   "var": 1.63
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 3.87,
+   "var": -4.68
+  },
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 4.92,
+   "var": -4.65
+  },
+  {
+   "cod": "MRVE3",
+   "nome": "MRV",
+   "preco": 4.54,
+   "var": -4.02
+  },
+  {
+   "cod": "RENT3",
+   "nome": "Localiza",
+   "preco": 28.22,
+   "var": -3.59
+  },
+  {
+   "cod": "VAMO3",
+   "nome": "Vamos",
+   "preco": 2.84,
+   "var": -3.4
+  }
+ ],
+ "ibov": {
+  "pontos": 166996.88,
+  "var": 0.01
+ },
+ "dolar": {
+  "preco": 5.6705,
+  "var": 0.48
+ },
+ "conf": {
+  "fimPregao": 1798488000000,
+  "ibovHorario": 1798492680000,
+  "ibovData": "2026-12-28",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
