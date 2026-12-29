@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-29",
+ "geradoEm": 1798581650838,
+ "altas": [
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.25,
+   "var": 6.71
+  },
+  {
+   "cod": "ASAI3",
+   "nome": "Assaí",
+   "preco": 10.28,
+   "var": 4.26
+  },
+  {
+   "cod": "VBBR3",
+   "nome": "Vibra",
+   "preco": 33.68,
+   "var": 3.95
+  },
+  {
+   "cod": "CSAN3",
+   "nome": "Cosan",
+   "preco": 3.24,
+   "var": 3.85
+  },
+  {
+   "cod": "UGPA3",
+   "nome": "Ultrapar",
+   "preco": 33.17,
+   "var": 3.85
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 8.08,
+   "var": -19.76
+  },
+  {
+   "cod": "BEEF3",
+   "nome": "Minerva",
+   "preco": 3.62,
+   "var": -2.69
+  },
+  {
+   "cod": "NATU3",
+   "nome": "Natura",
+   "preco": 3.83,
+   "var": -1.03
+  },
+  {
+   "cod": "CSMG3",
+   "nome": "Copasa",
+   "preco": 56.68,
+   "var": -0.82
+  },
+  {
+   "cod": "VALE3",
+   "nome": "Vale",
+   "preco": 54.84,
+   "var": -0.69
+  }
+ ],
+ "ibov": {
+  "pontos": 168224.94,
+  "var": 0.74
+ },
+ "dolar": {
+  "preco": 5.6694,
+  "var": -0.15
+ },
+ "conf": {
+  "fimPregao": 1798574400000,
+  "ibovHorario": 1798579080000,
+  "ibovData": "2026-12-29",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
