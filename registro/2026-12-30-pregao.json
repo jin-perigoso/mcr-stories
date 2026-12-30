@@ -1,0 +1,83 @@
+{
+ "data": "2026-12-30",
+ "geradoEm": 1798668038176,
+ "altas": [
+  {
+   "cod": "MBRF3",
+   "nome": "MBRF",
+   "preco": 20.01,
+   "var": 7.93
+  },
+  {
+   "cod": "BEEF3",
+   "nome": "Minerva",
+   "preco": 3.79,
+   "var": 4.7
+  },
+  {
+   "cod": "AZZA3",
+   "nome": "Azzas 2154",
+   "preco": 14.52,
+   "var": 2.98
+  },
+  {
+   "cod": "MGLU3",
+   "nome": "Magazine Luiza",
+   "preco": 8.29,
+   "var": 2.6
+  },
+  {
+   "cod": "RAIL3",
+   "nome": "Rumo",
+   "preco": 16.07,
+   "var": 1.64
+  }
+ ],
+ "baixas": [
+  {
+   "cod": "BRAV3",
+   "nome": "Brava Energia",
+   "preco": 10.75,
+   "var": -4.02
+  },
+  {
+   "cod": "HAPV3",
+   "nome": "Hapvida",
+   "preco": 5.14,
+   "var": -2.1
+  },
+  {
+   "cod": "VALE3",
+   "nome": "Vale",
+   "preco": 54.06,
+   "var": -1.42
+  },
+  {
+   "cod": "SMFT3",
+   "nome": "Smart Fit",
+   "preco": 20.1,
+   "var": -0.99
+  },
+  {
+   "cod": "PETR3",
+   "nome": "Petrobras",
+   "preco": 47.13,
+   "var": -0.92
+  }
+ ],
+ "ibov": {
+  "pontos": 168104.05,
+  "var": -0.07
+ },
+ "dolar": {
+  "preco": 5.7054,
+  "var": 0.56
+ },
+ "conf": {
+  "fimPregao": 1798660800000,
+  "ibovHorario": 1798665600000,
+  "ibovData": "2026-12-30",
+  "acoes": 76,
+  "carteira": 76
+ }
+}
