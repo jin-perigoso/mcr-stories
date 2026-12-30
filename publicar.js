@@ -263,7 +263,10 @@ async function feed(simular) {
       const raw = (f) => `https://raw.githubusercontent.com/${repo}/master/feed/${encodeURIComponent(nome)}/${encodeURIComponent(f)}`;
       if (simular) { console.log(`feed ${nome}: publicaria ${(p.imagens || [p.video]).map(raw).join(', ')}`); continue; }
       let container;
-      if (p.imagens) {
+      if (p.imagens && p.imagens.length === 1) {
+        // imagem única: a API não aceita carrossel com 1 item
+        ({ id: container } = await graph('POST', `${IG_USER_ID}/media`, { image_url: raw(p.imagens[0]), caption: legenda }));
+      } else if (p.imagens) {
         // carrossel: um contêiner por imagem (JPEG), depois o contêiner CAROUSEL com os filhos na ordem
         const filhos = [];
         for (const img of p.imagens) {

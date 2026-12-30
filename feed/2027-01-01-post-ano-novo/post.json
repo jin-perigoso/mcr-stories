@@ -1,0 +1,7 @@
+{
+  "quando": "2027-01-01T00:00:00-03:00",
+  "imagens": ["1.jpg"],
+  "legenda": "legenda.txt",
+  "telegram": false,
+  "x": false
+}
